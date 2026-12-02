@@ -12,7 +12,7 @@ from vega_datasets import data
  
 st.title('Streamlit App for IS445: ID32437')
 
-st.text("The URL for this app is: https://huggingface.co/spaces/jnaiman/is445_demo")
+st.text("The URL for this app is: https://is445-demo-yanxinchen.streamlit.app/")
 
 source = data.seattle_weather()
 
